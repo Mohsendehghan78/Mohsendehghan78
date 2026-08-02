@@ -12,7 +12,7 @@ const mohsen = {
   specialization: ["React.js", "Next.js", "TypeScript"],
   currentFocus: "Building scalable web applications",
   openToCollaborate: true,
-  email: "Dehghanmohsen880@yahoo.com"
+  email: "mohsendehghandev.com"
 };
 ```
 
